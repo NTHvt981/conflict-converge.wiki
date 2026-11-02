@@ -82,7 +82,7 @@ Duel, no maneuvering, both units in range from the start:
 | Artillery vs Light Tank | 6 | ~18s |
 
 Duels are long, so numbers and focus fire decide fights more than raw stats. Two Anti-Armor
-kill a Heavy Tank in half the time; eight of them cost about the same as the tank.
+kill a Heavy Tank in half the time, and eight of them cost about the same as the tank.
 
 ## Buildings
 
