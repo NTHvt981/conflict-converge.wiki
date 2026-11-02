@@ -81,7 +81,9 @@ Both sides get identical rules — mirrored factions, no asymmetry.
 **Harvest.** Click the Engineer, then right-click an iron node (the `I` tiles). The Engineer
 stands on the node and trickles iron — about 10 iron/s, or 8 oil/s on an `O` node. Nodes
 deplete and refill later, so move the Engineer to a fresh one when a node empties. Your Base
-also earns 2 iron/s and 1 oil/s on its own.
+also earns 2 iron/s and 1 oil/s on its own, though that trickle stops at your storage cap (500
+iron and 500 oil, +1000 per Depot) — and since you start with 1000 iron, it only resumes once
+you spend below 500.
 
 **Queue units.** The Production panel on the right is always visible. **Inf** lists Rifle
 Infantry, Anti-Armor, Engineer, and Medic; **Veh** lists IFV, Artillery, Light Tank, and Heavy
